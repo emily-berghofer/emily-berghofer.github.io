@@ -24,4 +24,6 @@ A beautiful example of a Koszul filtration
 
 Macaulay2 package
 ======
-Check out the Macaulay2 package KoszulFiltrations on my github, soon to be submitted to Maculay 2. 
+Do you want to find your own Koszul filtration? 
+Check out the [KoszulFiltrations](https://github.com/emily-berghofer/KoszulFiltrations) package in Macaulay2!
+
