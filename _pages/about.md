@@ -10,10 +10,14 @@ redirect_from:
 I am a PhD student at Mälardalen University, expected to graduate 2029. My main focus is Commutative Algebra, I am particularly interested in Koszul Algebras and Koszul filtrations.
 
 My supervisors are:
-Peder Thompson (main supervisor) MDU
-Kathlen Kohn KTH
-Alessandro Papadopulus MDU
-Thomas Westerbäck MDU
+
+[Peder Thompson](https://sites.google.com/view/pederthompson) (main supervisor) MDU
+
+[Kathlen Kohn](https://kathlenkohn.github.io/index.html) KTH
+
+[Alessandro Papadopulus](https://orbit.dtu.dk/en/persons/alessandro-papadopoulos/) DTU
+
+[Thomas Westerbäck](https://www.mdu.se/en/malardalen-university/staff?id=thomas.westerback) MDU
 
 A beautiful example of a Koszul filtration
 ======
